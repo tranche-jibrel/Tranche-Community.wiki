@@ -1,0 +1,22 @@
+
+
+ACDAI : https://etherscan.io/token/0x769fBF12016C9Df5247b2a13D1aE3c93d6B4CB0f - 0x5ad3330aebdd74d7dda641d37273ac1835ee9330 
+
+BCDAI : https://etherscan.io/token/0x0f18F632e2046F5c28F94498905806F2D52Ff6F1 - 0x5ad3330aebdd74d7dda641d37273ac1835ee9330 
+
+ACUSDC: https://etherscan.io/token/0xC3777A4Ab9d62403d08550193F74C769986Bff6c - 0x5ad3330aebdd74d7dda641d37273ac1835ee9330 
+
+BCUSDC: https://etherscan.io/token/0x5F5b8ef49FBaEADAbA3611B43C68FbCAEAcDa5b1 - 0x5ad3330aebdd74d7dda641d37273ac1835ee9330 
+
+ACLINK : https://etherscan.io/token/0xf94cb5735a8a68c670734128ca45542ac96052db - 0x5ad3330aebdd74d7dda641d37273ac1835ee9330 
+
+BCLINK : https://etherscan.io/token/0xe8988c2156fbf670e0caf6ea21309b236fb39900 - 0x5ad3330aebdd74d7dda641d37273ac1835ee9330 
+
+ACWBTC: https://etherscan.io/token/0x57866541f993b66357acb00e2bc6cf9c5067539e - 0x5ad3330aebdd74d7dda641d37273ac1835ee9330 
+
+BCWBTC: https://etherscan.io/token/0xf73183AC8F7158F40593CCA3108969A5a859cEd0 - 0x5ad3330aebdd74d7dda641d37273ac1835ee9330 
+
+
+ACTUSD: https://etherscan.io/token/0xb6cBa9356Bc3Ad2a4BC66602f4b10eA1dC8F393F - 0x7e6068bc4902085a8d5866d03b2f7bb35e5b2a05 
+
+BCTUSD: https://etherscan.io/token/0x2929db4fda60b273fe300c816375c78be7c64129 - 0x7e6068bc4902085a8d5866d03b2f7bb35e5b2a05
